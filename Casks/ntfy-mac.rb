@@ -1,6 +1,6 @@
 cask "ntfy-mac" do
-  version "2.1.1"
-  sha256 "f212cb90b8e23a2fae54d77262b627ef493b8b3ed35761ed588619417f5ae356"
+  version "2.2.0"
+  sha256 "4989223e26b06eacb725c09902cd59ea1acc80ec77fed8778df70f147aa9a605"
 
   url "https://github.com/jkrumm/ntfy-mac/releases/download/v#{version}/NtfyMac-#{version}.zip"
   name "ntfy-mac"
