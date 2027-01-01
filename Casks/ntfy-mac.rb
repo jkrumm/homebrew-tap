@@ -1,11 +1,11 @@
 cask "ntfy-mac" do
-  version "2.5.0"
-  sha256 "80d3d0b317ad3e9bd56506e5b2b1442c4fe41217c374f5b9cfca39099b455e0e"
+  version "2.6.0"
+  sha256 "be76a5a1c8e7a8aa44d643ee13de58d7b3a87450f8a1717b1aef6dc5c8757626"
 
   url "https://github.com/jkrumm/ntfy-mac/releases/download/v#{version}/NtfyMac-#{version}.zip"
   name "ntfy-mac"
   desc "Client and CLI for ntfy servers"
-  homepage "https://github.com/jkrumm/ntfy-mac"
+  homepage "https://ntfy-mac.jkrumm.com/"
 
   livecheck do
     url :url
